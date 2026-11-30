@@ -1,0 +1,9 @@
+{
+  "name": "jekpe",
+  "version": "3.1.0",
+  "description": "JEKPE student collaboration platform (hardened)",
+  "main": "server.js",
+  "scripts": { "start": "node server.js", "test": "node test/smoke.js" },
+  "engines": { "node": ">=18" },
+  "optionalDependencies": { "pg": "^8.11.0" }
+}

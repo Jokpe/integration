@@ -1,0 +1,250 @@
+.dashboard-body {
+    background: #f2f6fc;
+}
+
+.topbar {
+    min-height: 68px;
+    padding: 12px max(20px, calc((100% - 1060px) / 2));
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+    background: #fff;
+    border-bottom: 1px solid #e5edf7;
+}
+
+.topbar-brand {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    color: #0878e8;
+    font-size: 21px;
+    font-weight: 800;
+    letter-spacing: 1px;
+    text-decoration: none;
+}
+
+.mini-logo {
+    width: 36px;
+    height: 36px;
+    display: grid;
+    place-items: center;
+    border-radius: 11px;
+    background: #0878e8;
+    color: #fff;
+    font-size: 20px;
+}
+
+.logout-btn {
+    padding: 10px 16px;
+    border: 1px solid #dce4ef;
+    border-radius: 9px;
+    background: #fff;
+    color: #334155;
+    font-weight: 700;
+    cursor: pointer;
+}
+
+.logout-btn:hover {
+    border-color: #0878e8;
+    color: #0878e8;
+}
+
+.dashboard-container {
+    width: min(100% - 32px, 1060px);
+    margin: 28px auto 50px;
+}
+
+.welcome-panel {
+    padding: 28px;
+    border-radius: 18px;
+    background: linear-gradient(120deg, #0878e8, #075db8);
+    color: #fff;
+}
+
+.eyebrow {
+    margin-bottom: 10px;
+    font-size: 11px;
+    font-weight: 800;
+    letter-spacing: 1.6px;
+    opacity: .8;
+}
+
+.welcome-panel h1 {
+    margin-bottom: 8px;
+    font-size: clamp(25px, 5vw, 34px);
+}
+
+.welcome-panel p:last-child {
+    line-height: 1.6;
+    opacity: .9;
+}
+
+.stats-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 14px;
+    margin: 18px 0;
+}
+
+.stat-card, .profile-card, .next-panel {
+    padding: 22px;
+    border: 1px solid #e6edf6;
+    border-radius: 16px;
+    background: #fff;
+    box-shadow: 0 5px 20px rgba(20, 50, 90, .035);
+}
+
+.stat-card {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+.stat-number {
+    color: #0878e8;
+    font-size: 30px;
+    font-weight: 800;
+}
+
+.stat-label {
+    color: #64748b;
+    font-size: 13px;
+}
+
+.section-heading {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+    margin-bottom: 20px;
+}
+
+.section-heading h2, .next-panel h2 {
+    margin-bottom: 6px;
+    font-size: 19px;
+}
+
+.section-heading p, .next-panel > p {
+    color: #64748b;
+    font-size: 13px;
+    line-height: 1.6;
+}
+
+.profile-avatar {
+    flex: 0 0 48px;
+    width: 48px;
+    height: 48px;
+    display: grid;
+    place-items: center;
+    border-radius: 50%;
+    background: #e6f2ff;
+    color: #0878e8;
+    font-size: 21px;
+    font-weight: 800;
+}
+
+.profile-details {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 18px;
+}
+
+.profile-details div {
+    min-width: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+.profile-details span {
+    color: #8492a6;
+    font-size: 12px;
+}
+
+.profile-details strong {
+    overflow-wrap: anywhere;
+    color: #243b5a;
+    font-size: 14px;
+}
+
+.next-panel {
+    margin-top: 18px;
+}
+
+.coming-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 12px;
+    margin-top: 18px;
+}
+
+.coming-item {
+    min-height: 112px;
+    padding: 14px;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 6px;
+    border-radius: 12px;
+    background: #f5f9ff;
+}
+
+.coming-item span {
+    font-size: 22px;
+}
+
+.coming-item strong {
+    font-size: 13px;
+}
+
+.coming-item small {
+    color: #8492a6;
+    font-size: 11px;
+}
+
+@media (max-width: 560px) {
+    .dashboard-container {
+        margin-top: 18px;
+    }
+
+    .welcome-panel {
+        padding: 23px 20px;
+    }
+
+    .profile-details {
+        grid-template-columns: 1fr;
+        gap: 15px;
+    }
+
+    .coming-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .coming-item {
+        min-height: auto;
+        display: grid;
+        grid-template-columns: 30px 1fr;
+        align-items: center;
+    }
+
+    .coming-item small {
+        grid-column: 2;
+    }
+}
+
+
+.dashboard-course-link {
+    display: inline-block;
+    padding: 11px 16px;
+    border-radius: 9px;
+    background: #0878e8;
+    color: #fff;
+    font-size: 13px;
+    font-weight: 700;
+    text-decoration: none;
+}
+
+.dashboard-course-link:hover {
+    background: #0563c4;
+}
